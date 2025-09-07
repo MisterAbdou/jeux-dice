@@ -1,0 +1,105 @@
+html{
+        margin: 0;
+        padding: 0;
+        box-sizing: inherit;
+        background-color: rgb(245, 241, 241);
+}
+body{
+        box-sizing: border-box;
+        display: flex;
+}
+main{
+        position: absolute;
+        top: 4rem;
+        left: 10rem;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+}
+.name{
+        font-size:2rem ;
+}
+.player{
+         display: flex;
+         border: 2px solid black;
+         justify-content: center;
+         text-align: center;
+         flex-direction: column;
+         background-image: linear-gradient(red,rgb(8, 8, 8));
+         width: 500px;
+         padding-top:3rem ; 
+         height: 500px;
+         box-sizing: content-box;
+         color: white;
+         font-size: larger;
+}
+.player--1{
+        border-radius: 00px  25px  25px 00px;
+}
+.player--0{
+        border-radius: 25px  00px  00px 25px;   
+}
+
+.btn{
+        text-align: center;
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        padding: 8px;
+        border-radius: 25px ;
+        opacity:0.9;
+        z-index: 2;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;  
+}
+.dice{
+        width: 100px;
+        position: absolute;
+        left: 28rem;
+        top: 10rem;
+        border: 2px solid black;
+        border-radius: 5px;
+}
+.score{
+        font-size: 6rem; 
+}
+#btn--new{
+        position:absolute;
+        top: 2rem;
+}
+#btn--roll{
+        position: absolute;
+        top:30em;
+        padding-left: 1.8rem;
+        width: 6rem;
+        text-align: center;
+}
+#btn--hold{
+         position: absolute;
+         top: 29rem;
+         width: 6rem;
+         text-align: center;
+         padding-left: 1.2rem;
+}
+.btn:hover{
+        background-color: white;
+        transform: scale(.9);
+}
+.courant{
+        background-color:rgb(255, 255, 255);
+        border: 2px solid  black;
+        width: 150px;
+        color: black;
+        margin-left: 10rem;
+        margin-bottom:5rem;
+        border-radius:16px;
+}
+.player--winner{
+         background-image :linear-gradient(rgb(6, 6, 6) ,rgb(218, 232, 18));
+         color: white;
+}
+.hidden{
+        display: none;
+}
+.player--active{
+         background-image:linear-gradient(rgb(249, 76, 76),rgb(37, 33, 33));     
+}
